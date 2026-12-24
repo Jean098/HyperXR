@@ -55,8 +55,8 @@ class OceanApp(private val ctx: XrContext, private val onClose: () -> Unit) : Sc
     // quick settings
     var light = prefs.getFloat("light", 0.75f); set(v) { field = v.coerceIn(0f, 1f); prefs.edit().putFloat("light", field).apply() }
     var volume = prefs.getFloat("volume", 0.7f); set(v) { field = v.coerceIn(0f, 1f); prefs.edit().putFloat("volume", field).apply() }
-    var rain = prefs.getBoolean("rain", false); set(v) { field = v; prefs.edit().putBoolean("rain", v).apply() }
-    var thunder = prefs.getBoolean("thunder", false); set(v) { field = v; prefs.edit().putBoolean("thunder", v).apply() }
+    var rain = prefs.getBoolean("rain", true); set(v) { field = v; prefs.edit().putBoolean("rain", v).apply() }
+    var thunder = prefs.getBoolean("thunder", true); set(v) { field = v; prefs.edit().putBoolean("thunder", v).apply() }
     var rough = prefs.getBoolean("rough", false); set(v) { field = v; prefs.edit().putBoolean("rough", v).apply() }
     var showDepth = true
 
